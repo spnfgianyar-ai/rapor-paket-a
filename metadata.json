@@ -1,0 +1,6 @@
+{
+  "name": "E-Rapor Paket A — UPTD SPNF SKB Gianyar",
+  "description": "Aplikasi Administrasi Akademik dan Penilaian Hasil Belajar Pendidikan Kesetaraan Paket A Kurikulum Merdeka (TA 2026/2027) UPTD SPNF SKB Kabupaten Gianyar terintegrasi Google Sheets & Google Drive.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
