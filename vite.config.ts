@@ -6,7 +6,7 @@ import { defineConfig } from 'vite';
 
 export default defineConfig(({ command }) => {
   // Ganti 'nama-repo-anda' dengan nama repositori GitHub Anda
-  const repoName = 'rapor-paket-a';
+  const repoName = 'spnfgianyar-ai/rapor-paket-a';
 
   return {
     base: command === 'build' ? `/${repoName}/` : '/',
